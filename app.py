@@ -800,7 +800,7 @@ def page_feedback():
 # =====================================================================
 # PROGRAMME PRINCIPAL
 # =====================================================================
-st.set_page_config(page_title="Auto Data App · Sénégal", page_icon="🚗", layout="wide")
+st.set_page_config(page_title="Auto Data App · Sénégal", layout="wide")
 st.markdown(CSS, unsafe_allow_html=True)
 st.session_state.setdefault("page", "overview")
 st.session_state.setdefault("history", [])

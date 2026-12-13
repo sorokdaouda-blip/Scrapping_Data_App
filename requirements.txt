@@ -1,0 +1,5 @@
+streamlit>=1.50
+pandas
+numpy
+selenium>=4.20
+plotly
